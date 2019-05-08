@@ -1,17 +1,17 @@
 ## Controls 
-1. **Autoclicker**
-   - Mouse button 1
-     - On/Off - Mouse button 2
-   - Custom button
-     - On - Mouse button 2 + Right button
-     - Off -  Mouse button 2
-2. **Auto mining**
-   - Horizontal mining
-     - On - RControl + W
-     - Off - Mouse button 2
+1. **Autoclicker** `DONE`
+   - Mouse button 1 `DONE`
+     - On/Off - Middle mouse button 
+   - Custom button `DONE`
+     - On - Middle mouse button + Needed button
+     - Off -  Middle mouse button
+2. **Auto mining** `WIP`
+   - Horizontal mining `WIP`
+     - On - RAlt + W
+     - Off - Middle mouse button
    - Vertical mining
-     - On - RControl + D
-     - Off - Mouse button 2
+     - On - RAlt + D
+     - Off - Middle mouse button
    - Smart mining
-     - On - RControl + S
-     - Off - Mouse button 2
+     - On - RAlt + S
+     - Off - Middle mouse button
